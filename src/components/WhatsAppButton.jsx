@@ -2,7 +2,7 @@ import React from 'react';
 import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppButton() {
-  const whatsappNumber = "244900000000"; // Substitua pelo número real da Pevid
+  const whatsappNumber = "244931358897"; // Substitua pelo número real da Pevid
   const message = encodeURIComponent("Olá! Vim pelo site da Pevid Construção e gostaria de solicitar um orçamento.");
 
   return (

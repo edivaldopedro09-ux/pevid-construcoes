@@ -71,11 +71,11 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-pevid-yellow shrink-0" size={18} />
-                <span>+244 9XX XXX XXX</span>
+                <span>+244 931 358 897</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-pevid-yellow shrink-0" size={18} />
-                <span>geral@pevidconstrucao.com</span>
+                <span>pvideira946@gmail.com</span>
               </li>
             </ul>
           </div>

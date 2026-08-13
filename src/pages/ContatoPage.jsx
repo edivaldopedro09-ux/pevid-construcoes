@@ -19,7 +19,7 @@ export default function ContatoPage() {
             </div>
             <div>
               <h3 className="font-bold text-lg text-pevid-navy">Telefone / WhatsApp</h3>
-              <p className="text-gray-600">+244 9XX XXX XXX</p>
+              <p className="text-gray-600">+244 931 358 897</p>
             </div>
           </div>
 
@@ -29,7 +29,7 @@ export default function ContatoPage() {
             </div>
             <div>
               <h3 className="font-bold text-lg text-pevid-navy">E-mail</h3>
-              <p className="text-gray-600">contato@pevidconstrucao.com</p>
+              <p className="text-gray-600">pvideira946@gmail.com</p>
             </div>
           </div>
 
