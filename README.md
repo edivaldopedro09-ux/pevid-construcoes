@@ -1,16 +1,58 @@
-# React + Vite
+# 🏗️ Pevid Construções — Website Corporativo Moderno
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
-Currently, two official plugins are available:
+Website corporativo multipáginas, moderno e responsivo desenvolvido para a empresa **Pevid Construções**. O projeto foi idealizado para transmitir credibilidade, solidez e inovação no setor de engenharia e edificações, com foco em alta taxa de conversão e excelente experiência do usuário (UX).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 👨‍💻 Autor e Desenvolvedor
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este projeto foi projetado, arquitetado e desenvolvido exclusivamente por:
 
-## Expanding the Oxlint configuration
+* **Desenvolvedor:** Edivaldo dos Santos Pedro
+* **Cargo:** Técnico de Informática & Desenvolvedor de Software
+* **Empresa:** EDME Solutions
+* **Localização:** Luanda, Angola
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🚀 Funcionalidades Principais
+
+* **Navegação Multi-Páginas (SPA):** Roteamento fluído sem recarregamento de tela usando `react-router-dom`.
+* **Identidade Visual Personalizada:** Paleta de cores baseada no logotipo oficial (Azul Marinho `#202442`, Amarelo Mostarda `#EBB427` e Creme `#F5F4EE`).
+* **Galeria de Portfólio Interativa:** Filtro dinâmico por categoria de obra (Residencial, Comercial, Industrial e Reformas) com animações do `framer-motion`.
+* **Atendimento Rápido:** Botão flutuante integrado ao WhatsApp para solicitação direta de orçamentos.
+* **Layout 100% Responsivo:** Otimizado para telemóveis, tablets e computadores.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* **[React](https://react.dev/)** — Biblioteca principal para construção da interface.
+* **[Vite](https://vitejs.dev/)** — Build tool ultra-rápida para ambiente de desenvolvimento.
+* **[Tailwind CSS](https://tailwindcss.com/)** — Framework utilitário para estilização moderna e responsiva.
+* **[Framer Motion](https://www.framer.com/motion/)** — Biblioteca para animações e transições fluidas.
+* **[React Router DOM](https://reactrouter.com/)** — Gerenciamento de rotas e navegação.
+* **[Lucide React](https://lucide.dev/)** — Pacote de ícones minimalistas.
+
+---
+
+## 📂 Estrutura de Pastas
+
+```text
+pevid-construcoes/
+├── public/
+├── src/
+│   ├── assets/           # Imagens institucionais e logotipo
+│   ├── components/       # Componentes reutilizáveis (Navbar, Footer, Hero, Stats, WhatsAppButton)
+│   ├── pages/            # Páginas completas (Home, Sobre, ServicosPage, PortfolioPage, ContatoPage)
+│   ├── App.jsx           # Roteamento principal do projeto
+│   ├── main.jsx          # Ponto de entrada do React
+│   └── index.css         # Configurações globais e diretivas do Tailwind
+├── tailwind.config.js    # Injeção das cores institucionais da Pevid
+├── postcss.config.js     # Configuração de suporte ao Tailwind
+└── package.json          # Gerenciamento de dependências

@@ -84,7 +84,7 @@ export default function Footer() {
 
         {/* Divisória e Copyright */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400 gap-4">
-          <p>© {new Date().getFullYear()} Pevid Construção. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Edivaldo Pedro. Todos os direitos reservados.</p>
           <p>Construindo com Rigor, Qualidade e Segurança.</p>
         </div>
       </div>
