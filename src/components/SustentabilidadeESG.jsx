@@ -2,6 +2,10 @@ import React from 'react';
 import { Leaf, Cpu, ShieldAlert, Award } from 'lucide-react';
 
 export default function SustentabilidadeESG() {
+  // Imagem principal + imagem de fallback em caso de falha de carregamento
+  const mainImage = "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80";
+  const fallbackImage = "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80";
+
   return (
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -9,7 +13,9 @@ export default function SustentabilidadeESG() {
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="text-pevid-yellow font-bold text-xs uppercase tracking-widest">Inovação & Sustentabilidade</span>
+              <span className="text-pevid-yellow font-bold text-xs uppercase tracking-widest">
+                Inovação & Sustentabilidade
+              </span>
               <h2 className="text-3xl md:text-4xl font-extrabold mt-2 mb-6 leading-tight">
                 Engenharia do Futuro com Responsabilidade Ambiental
               </h2>
@@ -54,8 +60,12 @@ export default function SustentabilidadeESG() {
 
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=800&q=80" 
-                alt="Engenharia do Futuro" 
+                src={mainImage} 
+                alt="Engenharia do Futuro e Sustentabilidade" 
+                onError={(e) => {
+                  e.target.onerror = null;
+                  e.target.src = fallbackImage;
+                }}
                 className="rounded-2xl shadow-2xl object-cover w-full h-[400px] border border-white/10"
               />
               <div className="absolute -bottom-6 -left-6 bg-pevid-yellow text-pevid-navy p-6 rounded-xl font-bold shadow-xl hidden sm:block">
